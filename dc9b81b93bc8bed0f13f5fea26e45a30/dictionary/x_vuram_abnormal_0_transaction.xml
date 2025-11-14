@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="dc1d19753bc0bed0cb98111864e45a50" label="Transaction" max_length="40" name="x_vuram_abnormal_0_transaction" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Account" max_length="40" name="account" type="string"/>
+        <element label="Balance (USD )" max_length="38" name="balance_usd" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Cheque Number" max_length="40" name="cheque_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Customer Name" max_length="40" name="customer_name" type="string"/>
+        <element label="Deposit Amount (USD )" max_length="38" name="deposit_amount_usd" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Narrative " max_length="40" name="narrative" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="S No." max_length="40" name="s_no" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Transaction Date" max_length="40" name="transaction_date" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Transaction Remarks" max_length="1000" name="transaction_remarks" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Trans Reference" max_length="40" name="trans_reference" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Value Date" max_length="40" name="value_date" type="string"/>
+        <element label="Withdrawal Amount (USD)" max_length="38" name="withdrawal_amount_usd" type="decimal"/>
+    </element>
+</database>

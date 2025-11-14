@@ -11,7 +11,6 @@
             <sys_class_name>sys_documentation</sys_class_name>
             <sys_created_by>harini.ks</sys_created_by>
             <sys_created_on>2025-09-18 10:09:28</sys_created_on>
-            <sys_id>045b1db93b8cbed0f13f5fea26e45a7a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>Deposit Amount (USD )</sys_name>
             <sys_package display_value="Abnormal Transaction Detection" source="x_vuram_abnormal_0">dc9b81b93bc8bed0f13f5fea26e45a30</sys_package>
