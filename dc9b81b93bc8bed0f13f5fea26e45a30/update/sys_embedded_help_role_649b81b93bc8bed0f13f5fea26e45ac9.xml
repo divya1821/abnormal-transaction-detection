@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_vuram_abnormal_0.admin" name="x_vuram_abnormal_0.admin">a49b81b93bc8bed0f13f5fea26e45ac6</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>harini.ks</sys_created_by>
+        <sys_created_on>2025-09-18 09:00:41</sys_created_on>
+        <sys_id>649b81b93bc8bed0f13f5fea26e45ac9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>a49b81b93bc8bed0f13f5fea26e45ac6</sys_name>
+        <sys_package display_value="Abnormal Transaction Detection" source="x_vuram_abnormal_0">dc9b81b93bc8bed0f13f5fea26e45a30</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Abnormal Transaction Detection">dc9b81b93bc8bed0f13f5fea26e45a30</sys_scope>
+        <sys_update_name>sys_embedded_help_role_649b81b93bc8bed0f13f5fea26e45ac9</sys_update_name>
+        <sys_updated_by>harini.ks</sys_updated_by>
+        <sys_updated_on>2025-09-18 09:00:41</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

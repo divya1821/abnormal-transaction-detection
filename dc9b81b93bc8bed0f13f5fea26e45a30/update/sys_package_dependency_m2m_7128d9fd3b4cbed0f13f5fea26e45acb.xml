@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="System Import Sets" source="com.glide.system_import_set">ef5b20d23b221210cb98111864e45ad5</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>harini.ks</sys_created_by>
+        <sys_created_on>2025-09-18 09:55:39</sys_created_on>
+        <sys_id>7128d9fd3b4cbed0f13f5fea26e45acb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Abnormal Transaction Detection" source="x_vuram_abnormal_0">dc9b81b93bc8bed0f13f5fea26e45a30</sys_package>
+        <sys_updated_by>harini.ks</sys_updated_by>
+        <sys_updated_on>2025-09-18 09:55:39</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

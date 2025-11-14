@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="narrative" label="Narrative " language="en" table="x_vuram_abnormal_0_transaction">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>narrative</element>
+            <help/>
+            <hint/>
+            <label>Narrative </label>
+            <language>en</language>
+            <name>x_vuram_abnormal_0_transaction</name>
+            <plural>Narrative s</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>divya.suresh</sys_created_by>
+            <sys_created_on>2025-09-18 10:17:09</sys_created_on>
+            <sys_id>bc1d59753bc0bed0cb98111864e45a2e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Narrative</sys_name>
+            <sys_package display_value="Abnormal Transaction Detection" source="x_vuram_abnormal_0">dc9b81b93bc8bed0f13f5fea26e45a30</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Abnormal Transaction Detection">dc9b81b93bc8bed0f13f5fea26e45a30</sys_scope>
+            <sys_update_name>sys_documentation_x_vuram_abnormal_0_transaction_narrative_en</sys_update_name>
+            <sys_updated_by>divya.suresh</sys_updated_by>
+            <sys_updated_on>2025-09-18 10:17:09</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
